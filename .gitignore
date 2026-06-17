@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Data
+data/*.db
+data/*.sqlite
+*.db
+*.sqlite
+
+# Output (keep output/ dir but ignore generated files)
+output/*.png
+output/*.csv
+output/*.json
+!output/.gitkeep
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (contains API key)
+config.py
